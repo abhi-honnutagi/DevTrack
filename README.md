@@ -167,19 +167,11 @@ cd client && npm run build
 
 ## Live Demonstration & Screenshots
 
-> **Note:** Replace the placeholder URLs and add captured screenshots in `docs/screenshots/` after deploying to Vercel & Render.
-
-- **Frontend Live URL (Vercel)**: `<ADD_VERCEL_URL>`
-- **Backend API URL (Render)**: `<ADD_RENDER_API_URL>`
 - **Postman Collection**: [`docs/DevTrack.postman_collection.json`](docs/DevTrack.postman_collection.json)
+- 
+- ### Working Project Demo
 
-| Screen | Preview |
-| --- | --- |
-| Login & Registration | `docs/screenshots/01-login.png` *(add screenshot)* |
-| Analytics Dashboard (Recharts) | `docs/screenshots/02-dashboard.png` *(add screenshot)* |
-| Projects & Member Management | `docs/screenshots/03-projects.png` *(add screenshot)* |
-| Tasks List & Drag-and-Drop Kanban | `docs/screenshots/04-kanban.png` *(add screenshot)* |
-| Team RBAC & Activity Timeline | `docs/screenshots/05-team-activity.png` *(add screenshot)* |
+[Watch DevTrack Working Demonstration](https://drive.google.com/file/d/1cXPndsAN8P6rmsfKazYC3ycEvggOAQxY/view?usp=drive_link)
 
 ---
 
