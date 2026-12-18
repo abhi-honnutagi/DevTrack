@@ -1,0 +1,35 @@
+Activity 3 — React Components and Kanban Board Review
+
+Tool: CodeZero VS Code Extension
+
+Objective
+
+Review React component organization, API integration, state management, responsiveness, and Kanban usability.
+
+Findings
+
+CodeZero identified:
+
+A 50-task limit in the Kanban view.
+
+Limited touch interaction for moving Kanban cards.
+
+Inconsistent task-status permission checks.
+
+API errors being displayed as empty states.
+
+Potential race conditions between asynchronous task requests.
+
+Missing tests for Kanban interactions and API failures.
+
+Proposed improvement
+
+Improve error handling in TaskDetailModal and TasksPage so users can distinguish between empty data and failed API requests.
+
+Verification
+
+The frontend was inspected, but tests and builds were not run during this review.
+
+Outcome
+
+Frontend review completed. Further implementation and testing are pending.

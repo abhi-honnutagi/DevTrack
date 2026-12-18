@@ -1,0 +1,25 @@
+Activity 4 — Authentication Debugging and Logout Fix
+
+Problem: When the logout API request failed, the session token was removed, but the React authentication state was not cleared. This could leave the user interface displaying a signed-in state.
+
+Investigation: Used CodeZero to trace the logout flow through authService.js, AuthContext.jsx, and Header.jsx.
+
+Fix implemented:
+
+Moved setUser(null) into a finally block in AuthContext.
+
+Added error handling in Header so the success message only appears when the server confirms logout.
+
+Added tests covering successful and failed logout scenarios.
+
+Verification: Ran the authentication and logout tests. Both test files passed, with 5 tests passing.
+
+Limitation: If the backend is unavailable, its HTTP-only cookie cannot be cleared by the frontend. A later refresh may restore the session.
+
+Files changed:
+
+client/src/context/AuthContext.jsx
+
+client/src/components/layout/Header.jsx
+
+client/src/tests/logout.test.jsx

@@ -1,0 +1,21 @@
+Activity 5 — Frontend Testing and Error Handling
+
+Objective: Improve test coverage for task-loading failures.
+
+Investigation: Used CodeZero to inspect existing backend and frontend tests and identify missing test cases.
+
+Finding: TasksPage already displayed an error state and supported retry when the task request failed. However, this behavior did not have a dedicated regression test.
+
+Implementation: Added client/src/tests/tasks-page.test.jsx to verify error display, suppression of the empty state, retry behavior, and successful task loading.
+
+Files changed:
+
+client/src/tests/tasks-page.test.jsx
+
+Verification:
+
+Focused test: 1 file, 1 test passed.
+
+Full frontend suite: 4 files, 9 tests passed.
+
+Limitation: The task service is mocked, so the test verifies frontend behavior rather than live backend connectivity.

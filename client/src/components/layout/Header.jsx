@@ -11,8 +11,12 @@ export function Header({ onMenuClick }) {
   const { showToast } = useToast();
 
   async function handleLogout() {
-    await logout();
-    showToast('Signed out successfully');
+    try {
+      await logout();
+      showToast('Signed out successfully');
+    } catch {
+      showToast('Signed out locally, but the server could not confirm logout.', 'error');
+    }
   }
 
   return (

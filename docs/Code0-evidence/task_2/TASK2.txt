@@ -1,0 +1,41 @@
+Activity 2 — MongoDB Schema and Relationship Review
+
+Tool: CodeZero VS Code Extension
+Project: DevTrack
+Models reviewed: User, Project, Task, Comment, Activity
+
+Objective
+
+Review Mongoose schemas, relationships, validation rules, indexes, and data consistency.
+
+Findings
+
+CodeZero identified:
+
+Potential dangling Activity references after task deletion.
+
+Project invariants enforced mainly through service logic.
+
+Activity actions and references needing stronger validation.
+
+Password maximum-length mismatch between model and API validation.
+
+Text indexes that may not benefit the current regex-based search implementation.
+
+Existing strengths
+
+Appropriate Mongoose references between collections.
+
+Unique email index.
+
+Password hashing and hidden password selection.
+
+Useful indexes for common project, task, comment, and activity queries.
+
+Verification
+
+CodeZero inspected the five model files without modifying application files. Recommendations require further inspection and tests before implementation.
+
+Outcome
+
+Database schema review completed. Potential improvements identified for validation, referential integrity, and index efficiency.
